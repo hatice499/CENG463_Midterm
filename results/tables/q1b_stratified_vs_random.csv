@@ -1,0 +1,5 @@
+data,method,mean_abs_dev_pp,p95_abs_dev_pp,max_abs_dev_pp,min_val_positives,max_val_positives
+"full (n=41,176)",stratified,0.003,0.003,0.003,928,928
+"full (n=41,176)",random,0.239,0.586,1.12,860,1020
+subsample (n=500),stratified,0.5,0.6,0.6,11,12
+subsample (n=500),random,2.264,5.6,9.6,2,20

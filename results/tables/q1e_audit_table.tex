@@ -1,0 +1,28 @@
+\begin{tabular}{llrrll}
+\toprule
+ & type & distinct & coded\_missing\_pct & issue & action \\
+feature &  &  &  &  &  \\
+\midrule
+age & numeric & 78 & 0.0000 & Max 98 (10 rows > 90); plausible & Keep; scale in pipeline \\
+job & nominal & 12 & 0.8000 & 'unknown' level & Keep 'unknown' as category; one-hot \\
+marital & nominal & 4 & 0.1900 & 'unknown' level & Keep 'unknown' as category; one-hot \\
+education & nominal & 8 & 4.2000 & 'unknown' level; 'illiterate' only 18 rows & Keep; one-hot (unseen levels ignored) \\
+default & nominal & 3 & 20.8700 & 20.9\% 'unknown'; only 3 'yes' (near-constant) & Keep; one-hot (unseen levels ignored) \\
+housing & nominal & 3 & 2.4000 & 'unknown' in same 990 rows as loan (joint missingness) & Keep 'unknown' as category; one-hot \\
+loan & nominal & 3 & 2.4000 & 'unknown' in same 990 rows as housing & Keep 'unknown' as category; one-hot \\
+contact & nominal & 2 & 0.0000 & - & One-hot \\
+month & nominal & 10 & 0.0000 & Calendar time; data ordered by date & One-hot; temporal validity is a limitation \\
+day\_of\_week & nominal & 5 & 0.0000 & - & One-hot \\
+duration & numeric & 1544 & 0.0000 & Known only after the call (target leakage) & REMOVED (used only in INVALID-2) \\
+campaign & numeric & 42 & 0.0000 & Right-skewed; 99th pct 14, max 56 & Keep (plausible); scale in pipeline \\
+pdays & numeric & 27 & 96.3200 & Sentinel 999 in 96.3\%; 999 not reliable as 'never contacted' & 999 -> NaN; median impute + indicator \\
+previous & numeric & 8 & 0.0000 & previous = 0 identical to poutcome = 'nonexistent' & Keep; derive previously\_contacted \\
+poutcome & nominal & 3 & 0.0000 & Redundant with previous & Keep; one-hot \\
+emp.var.rate & numeric & 10 & 0.0000 & r = 0.97 with euribor3m; 10 distinct values (time proxy) & Keep; collinearity is a limitation \\
+cons.price.idx & numeric & 26 & 0.0000 & 26 distinct values (time proxy) & Keep; scale in pipeline \\
+cons.conf.idx & numeric & 26 & 0.0000 & 26 distinct values (time proxy) & Keep; scale in pipeline \\
+euribor3m & numeric & 316 & 0.0000 & r = 0.97 / 0.95 with emp.var.rate / nr.employed & Keep; collinearity is a limitation \\
+nr.employed & numeric & 11 & 0.0000 & Quarterly indicator; 11 distinct values (time proxy) & Keep; collinearity is a limitation \\
+y & target & 2 & 0.0000 & Imbalanced: 11.27\% yes & Target; stratified split; imbalance-aware metrics \\
+\bottomrule
+\end{tabular}

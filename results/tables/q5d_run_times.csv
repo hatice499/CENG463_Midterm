@@ -1,0 +1,6 @@
+model,fit_s,predict_ms
+Logistic regression,0.0704,8.4316
+Naive Bayes (binned),0.0393,12.1015
+Random forest,1.177,32.6075
+AdaBoost,8.7541,134.1243
+Gradient boosting,8.4921,25.8036

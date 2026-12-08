@@ -1,0 +1,6 @@
+model,Val Macro-F1,Val accuracy,Val PR-AUC,Fit time (s),Predict time (ms)
+Logistic Regression (Q2 reference),0.7174,0.8789,0.4644,0.0691,8.1622
+Decision tree,0.7099,0.8759,0.4542,0.0958,8.3227
+Random forest,0.724,0.881,0.4711,1.1562,32.4213
+AdaBoost,0.7199,0.8815,0.4738,8.5977,131.9124
+Gradient boosting,0.7211,0.8783,0.476,8.3924,25.563

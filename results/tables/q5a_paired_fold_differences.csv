@@ -1,0 +1,6 @@
+model,model_std,mean_diff_vs_RF,std_diff_vs_RF,folds_RF_better
+Logistic regression,0.0199,-0.0162,0.0094,5
+Naive Bayes (binned),0.0212,-0.0567,0.0082,5
+Random forest,0.0286,0.0,0.0,0
+AdaBoost,0.0289,-0.0024,0.0031,3
+Gradient boosting,0.0303,-0.0045,0.0064,4

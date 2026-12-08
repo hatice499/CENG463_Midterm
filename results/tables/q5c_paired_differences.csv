@@ -1,0 +1,9 @@
+comparison,metric,mean_diff,ci_low,ci_high,share_RF_better,ci_excludes_0
+RF - Logistic regression,pr_auc,0.0065,-0.0071,0.0201,0.8355,False
+RF - Logistic regression,macro_f1,0.0066,-0.0007,0.0144,0.966,False
+RF - Naive Bayes (binned),pr_auc,0.0415,0.022,0.0599,1.0,True
+RF - Naive Bayes (binned),macro_f1,0.0079,0.0005,0.0149,0.9805,True
+RF - AdaBoost,pr_auc,-0.0033,-0.0153,0.0085,0.297,False
+RF - AdaBoost,macro_f1,0.004,-0.002,0.0103,0.905,False
+RF - Gradient boosting,pr_auc,-0.0051,-0.0165,0.0058,0.179,False
+RF - Gradient boosting,macro_f1,0.0029,-0.0026,0.0081,0.8485,False

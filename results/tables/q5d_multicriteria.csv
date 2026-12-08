@@ -1,0 +1,6 @@
+,performance,stability,robustness,fit_time,predict_time,interpretability,performance_score,stability_score,robustness_score,fit_time_score,predict_time_score,interpretability_score,total
+Logistic regression,0.4561,0.0199,-0.0846,0.0704,8.4316,1,0.714,1.0,0.683,0.996,1.0,1.0,0.821
+Naive Bayes (binned),0.4156,0.0212,-0.0554,0.0393,12.1015,1,0.0,0.875,0.888,1.0,0.971,1.0,0.608
+Random forest,0.4723,0.0286,-0.182,1.177,32.6075,0,1.0,0.163,0.0,0.869,0.808,0.0,0.45
+AdaBoost,0.4699,0.0289,-0.0394,8.7541,134.1243,0,0.958,0.135,1.0,0.0,0.0,0.0,0.599
+Gradient boosting,0.4678,0.0303,-0.0751,8.4921,25.8036,0,0.921,0.0,0.75,0.03,0.862,0.0,0.554

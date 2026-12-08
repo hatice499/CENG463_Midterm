@@ -1,0 +1,3 @@
+contact,n,subscriber_rate,missed_subscribers_FN_rate,false_alarm_FP_rate,mean_predicted_proba
+cellular,5145,0.15,0.398,0.115,0.143
+telephone,3090,0.05,0.735,0.025,0.054

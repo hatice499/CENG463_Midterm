@@ -1,0 +1,6 @@
+feature_1,feature_2,r
+city-mpg,highway-mpg,0.971
+length,curb-weight,0.878
+wheel-base,length,0.875
+width,curb-weight,0.867
+curb-weight,engine-size,0.851

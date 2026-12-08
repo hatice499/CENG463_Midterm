@@ -1,0 +1,13 @@
+\begin{tabular}{llrrr}
+\toprule
+ & frozen\_params & test\_MAE & test\_RMSE & test\_R2 \\
+model &  &  &  &  \\
+\midrule
+Dummy (mean of log price) & - & 5313.1850 & 7712.3590 & -0.0430 \\
+OLS & - & 1804.8030 & 2836.5860 & 0.8590 \\
+Ridge & \{'alpha': np.float64(0.316228)\} & 1357.9140 & 1944.6330 & 0.9340 \\
+Lasso & \{'alpha': np.float64(0.00075)\} & 1233.7350 & 1712.4920 & 0.9490 \\
+Decision tree & \{'max\_depth': 6, 'min\_samples\_leaf': 1\} & 2028.2060 & 3042.9770 & 0.8380 \\
+Random forest & \{'max\_features': 0.33, 'min\_samples\_leaf': 1\} & 1494.5040 & 2218.2740 & 0.9140 \\
+\bottomrule
+\end{tabular}

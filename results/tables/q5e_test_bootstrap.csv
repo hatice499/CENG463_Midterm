@@ -1,0 +1,6 @@
+model,pr_auc_ci_low,pr_auc_ci_high,macro_f1_ci_low,macro_f1_ci_high,pr_auc_diff_vs_final,pr_auc_diff_ci_low,pr_auc_diff_ci_high,macro_f1_diff_vs_final,macro_f1_diff_ci_low,macro_f1_diff_ci_high
+Logistic regression,0.3836,0.453,0.6747,0.7051,,,,,,
+Naive Bayes (binned),0.3437,0.4121,0.6676,0.6979,-0.0404,-0.0584,-0.0225,-0.0068,-0.0143,0.0004
+Random forest,0.4071,0.4788,0.684,0.7144,0.0254,0.0102,0.041,0.0096,0.0018,0.017
+AdaBoost,0.407,0.4766,0.6837,0.7137,0.0239,0.0122,0.0357,0.0088,0.0023,0.0154
+Gradient boosting,0.4072,0.4778,0.6806,0.711,0.0245,0.0123,0.0372,0.0061,-0.0009,0.0134

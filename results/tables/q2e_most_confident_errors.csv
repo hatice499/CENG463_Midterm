@@ -1,0 +1,11 @@
+,age,job,contact,month,day_of_week,campaign,previous,poutcome,nr.employed,euribor3m,proba,outcome
+39288,33,self-employed,cellular,mar,wed,1,1,success,5008.7,0.644,0.862,FP
+39289,37,technician,cellular,mar,wed,1,1,success,5008.7,0.644,0.852,FP
+39231,39,admin.,cellular,mar,thu,1,1,success,5008.7,0.65,0.847,FP
+40012,37,admin.,cellular,jul,fri,2,3,success,4991.6,0.79,0.831,FP
+37907,25,admin.,cellular,sep,thu,1,1,success,5017.5,0.809,0.809,FP
+17651,50,admin.,telephone,jul,mon,17,0,nonexistent,5228.1,4.962,0.015,FN
+1607,32,unknown,telephone,may,fri,4,0,nonexistent,5191.0,4.855,0.015,FN
+17456,51,services,telephone,jul,mon,3,0,nonexistent,5228.1,4.962,0.019,FN
+21389,58,unknown,cellular,aug,tue,10,0,nonexistent,5228.1,4.963,0.02,FN
+388,28,unknown,telephone,may,tue,1,0,nonexistent,5191.0,4.857,0.02,FN

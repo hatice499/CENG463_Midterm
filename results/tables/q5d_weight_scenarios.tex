@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrrrl}
+\toprule
+ & Logistic regression & Naive Bayes (binned) & Random forest & AdaBoost & Gradient boosting & winner \\
+\midrule
+Balanced (main) & 0.8210 & 0.6080 & 0.4500 & 0.5990 & 0.5540 & Logistic regression \\
+Performance-focused & 0.7940 & 0.4640 & 0.6000 & 0.6920 & 0.6550 & Logistic regression \\
+Deployment-focused & 0.8490 & 0.7080 & 0.3500 & 0.5030 & 0.4620 & Logistic regression \\
+Equal weights & 0.8990 & 0.7890 & 0.4730 & 0.3490 & 0.4270 & Logistic regression \\
+Performance only & 0.7140 & 0.0000 & 1.0000 & 0.9580 & 0.9210 & Random forest \\
+No interpretability & 0.7760 & 0.5100 & 0.5630 & 0.7480 & 0.6930 & Logistic regression \\
+No robustness & 0.8660 & 0.5150 & 0.6000 & 0.4650 & 0.4890 & Logistic regression \\
+\bottomrule
+\end{tabular}

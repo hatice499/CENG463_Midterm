@@ -1,0 +1,14 @@
+\begin{tabular}{llrrrrr}
+\toprule
+comparison & metric & mean\_diff & ci\_low & ci\_high & share\_RF\_better & ci\_excludes\_0 \\
+\midrule
+RF - Logistic regression & pr\_auc & 0.0065 & -0.0071 & 0.0201 & 0.8355 & False \\
+RF - Logistic regression & macro\_f1 & 0.0066 & -0.0007 & 0.0144 & 0.9660 & False \\
+RF - Naive Bayes (binned) & pr\_auc & 0.0415 & 0.0220 & 0.0599 & 1.0000 & True \\
+RF - Naive Bayes (binned) & macro\_f1 & 0.0079 & 0.0005 & 0.0149 & 0.9805 & True \\
+RF - AdaBoost & pr\_auc & -0.0033 & -0.0153 & 0.0085 & 0.2970 & False \\
+RF - AdaBoost & macro\_f1 & 0.0040 & -0.0020 & 0.0103 & 0.9050 & False \\
+RF - Gradient boosting & pr\_auc & -0.0051 & -0.0165 & 0.0058 & 0.1790 & False \\
+RF - Gradient boosting & macro\_f1 & 0.0029 & -0.0026 & 0.0081 & 0.8485 & False \\
+\bottomrule
+\end{tabular}

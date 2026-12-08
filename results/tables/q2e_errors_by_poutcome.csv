@@ -1,0 +1,4 @@
+poutcome,n,subscriber_rate,missed_subscribers_FN_rate,false_alarm_FP_rate,mean_predicted_proba
+failure,836,0.142,0.429,0.155,0.137
+nonexistent,7122,0.089,0.582,0.057,0.086
+success,277,0.632,0.011,0.922,0.643

@@ -1,0 +1,5 @@
+intervention,threshold,missed_subscribers_FN,false_alarms_FP,recall_yes,recall_no,precision_yes,accuracy,macro_f1,roc_auc,pr_auc
+1. None,0.5,717,108,0.2274,0.9852,0.6614,0.8998,0.6421,0.7978,0.4644
+2. Class weights (balanced),0.5,351,1006,0.6218,0.8623,0.3645,0.8352,0.6812,0.8,0.4619
+3. Random oversampling (train only),0.5,352,998,0.6207,0.8634,0.3659,0.8361,0.6819,0.7999,0.4613
+4. Threshold moving (OOF),0.23,422,575,0.5453,0.9213,0.4681,0.8789,0.7174,0.7978,0.4644

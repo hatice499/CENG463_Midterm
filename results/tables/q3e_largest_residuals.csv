@@ -1,0 +1,9 @@
+,make,body-style,engine-location,num-of-cylinders,engine-size,horsepower,curb-weight,price,Lasso_pred,Lasso_resid,RF_pred
+46,jaguar,sedan,front,12,326,262.0,3950,36000.0,47621.0,-11621.0,34546.0
+71,mercedes-benz,hardtop,front,8,304,184.0,3715,45400.0,34019.0,11381.0,34672.0
+15,bmw,sedan,front,6,209,182.0,3380,41315.0,30331.0,10984.0,29556.0
+122,porsche,hatchback,front,4,151,143.0,2778,22018.0,30151.0,-8133.0,14018.0
+62,mazda,sedan,front,4,140,120.0,2670,18280.0,11736.0,6544.0,14695.0
+199,volvo,sedan,front,6,145,106.0,3217,22470.0,17292.0,5178.0,17776.0
+124,porsche,hardtop,rear,6,194,207.0,2756,34028.0,29043.0,4985.0,32760.0
+200,volvo,sedan,front,4,141,114.0,3062,22625.0,17716.0,4909.0,17962.0

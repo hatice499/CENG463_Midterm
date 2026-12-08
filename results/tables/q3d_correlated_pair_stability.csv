@@ -1,0 +1,6 @@
+,city-mpg,city-mpg,city-mpg,city-mpg,highway-mpg,highway-mpg,highway-mpg,highway-mpg
+,mean,std,min,max,mean,std,min,max
+model,,,,,,,,
+Lasso,-0.052,0.039,-0.12,-0.019,0.001,0.004,-0.003,0.008
+OLS,-0.065,0.041,-0.133,-0.033,0.037,0.024,-0.001,0.053
+Ridge,-0.078,0.039,-0.143,-0.039,0.029,0.021,-0.007,0.044

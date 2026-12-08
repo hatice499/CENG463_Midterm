@@ -1,0 +1,36 @@
+{
+  "selected_model": "Logistic regression",
+  "selection_rule": "highest weighted multi-criteria score, balanced weights fixed before scoring",
+  "weights": {
+    "performance": 0.35,
+    "stability": 0.1,
+    "robustness": 0.25,
+    "fit_time": 0.05,
+    "predict_time": 0.05,
+    "interpretability": 0.2
+  },
+  "candidates": {
+    "Logistic regression": {
+      "threshold": 0.23,
+      "estimator": "LogisticRegression"
+    },
+    "Naive Bayes (binned)": {
+      "threshold": 0.84,
+      "estimator": "MultinomialNB"
+    },
+    "Random forest": {
+      "threshold": 0.22,
+      "estimator": "RandomForestClassifier"
+    },
+    "AdaBoost": {
+      "threshold": 0.33,
+      "estimator": "AdaBoostClassifier"
+    },
+    "Gradient boosting": {
+      "threshold": 0.21,
+      "estimator": "GradientBoostingClassifier"
+    }
+  },
+  "trained_on": "training set only (24,705 rows)",
+  "frozen_at": "2026-12-07 11:22:44"
+}
